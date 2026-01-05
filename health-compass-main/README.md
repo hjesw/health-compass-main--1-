@@ -47,7 +47,7 @@ NutriNova is an AI-driven health co-pilot that acts as a translator between comp
 ---
 
 ## ⚙️ Setup Instructions
-
+here is the live working url: https://health-compass-main-1-11.vercel.app/
 Follow these steps to run the project locally on your machine:
 
 1. Ensure you have [Node.js](https://nodejs.org/) installed (LTS version recommended).
